@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Miles On Cloud</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 4rem;
+      min-height: 100vh;
+      background-image: url(yuvin.jpg);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+
+    fieldset {
+      background: rgb(255, 255, 255);
+      max-width: 480px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.3);  /* 0.3 = 30% opaque, more transparent */
+      backdrop-filter: blur(10px);            /* frosted glass effect */
+      -webkit-backdrop-filter: blur(10px);    /* for Safari */
+      border: 0px solid rgba(255, 255, 255, 0.4);
+      border-radius: 10px;
+      padding: 2rem;
+    }
+
+    legend {
+      font-size: 18px;
+      font-weight: bold;
+      padding: 0 8px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      color: #555;
+      margin: 1rem 0 4px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      margin-top: 1.2rem;
+      padding: 10px;
+      background: #111;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #333;
+    }
+
+  </style>
+</head>
+<body>
+
+    <fieldset>
+      <legent style="color:black; font-family:'Courier New', Courier, monospace; font-size:xx-large;
+      display:flex; justify-content:center;">
+      Miles And Dreams
+      </legent>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Full Name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="example@example.com" required />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" />
+
+      <label for="subject">Favorite Places You Dream To Visit</label>
+      <select id="subject" name="subject">
+        <option value="">Other</option>
+        <option value="inquiry">Tokyo</option>
+        <option value="support">Seoul</option>
+        <option value="feedback">Chennai</option>
+        <option value="other">New York</option>
+      </select>
+
+      <label for="message">What You Find Interesting About Your Favorite Place</label>
+      <textarea id="message" name="message" rows="4" placeholder="Express Your Feelings....." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </fieldset>
+  </form>
+
+</body>
+</h
